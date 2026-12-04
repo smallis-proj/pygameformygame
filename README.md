@@ -10,4 +10,4 @@ tugas yang diberikan sekolah dan digarap oleh ~~3 orang~~ 4 orang.
 ## Project Structure
 pygameformygame/
 ---
-assets
+assets/
