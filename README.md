@@ -1,5 +1,5 @@
 # pygame for my school game project
 Project membuat game mengunakan Python.
 ## tentang
-*Game* dibalik project ini dibuat karena --kemauan kami sendiri-- 
-tugas yang diberikan sekolah dan digarap oleh --3 orang-- 4 orang.
+*Game* dibalik project ini dibuat karena ~~kemauan kami sendiri~~ 
+tugas yang diberikan sekolah dan digarap oleh ~~3 orang~~ 4 orang.
