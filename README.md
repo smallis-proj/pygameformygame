@@ -8,6 +8,8 @@ tugas yang diberikan sekolah dan digarap oleh ~~3 orang~~ 4 orang.
 - numpy
 - Pillow
 ## Project Structure
+
+```text
 pygameformygame/
 ---
 assets/
